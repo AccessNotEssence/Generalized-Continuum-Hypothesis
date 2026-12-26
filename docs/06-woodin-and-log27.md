@@ -158,7 +158,7 @@ The table below compiles the foundational historical monographs and peer-reviewe
 | **Act 06 · 1988–2026** | W. Hugh Woodin (1999 / 2010 / 2017) | *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal* (1999); "Suitable Extender Models I & II," *J. Math. Logic* **10** (2010); "The HOD Dichotomy," *Appalachian Set Theory* (2017). |
 | **Act 06 · 1988–2026** | Penelope Maddy (2011) & Joel David Hamkins (2012) | Maddy, *Defending the Axioms*, Oxford Univ. Press (2011); Hamkins, "The Set-Theoretical Multiverse," *Review of Symbolic Logic* **5** (2012), 416–449. |
 | **Act 06 · 1988–2026** | David Asperó & Ralf Schindler (2021) | "Martin's Maximum<sup>++</sup> Implies Woodin's Axiom (∗)," *Annals of Mathematics* **193** (2021), 793–835. |
-| **Act 06 · 1988–2026** | W. Hugh Woodin (World Science Festival) | *To Infinity and Beyond* — World Science Festival Panel Discussion on Infinity and the Continuum Hypothesis. |
+| **Act 06 · 1988–2026** | W. Hugh Woodin (World Science Festival) | *Infinity: The Science of Endless* — World Science Festival Panel Discussion on Infinity and the Continuum Hypothesis. |
 
 ---
 
