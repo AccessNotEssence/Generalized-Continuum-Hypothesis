@@ -85,7 +85,7 @@ Behind the technical clash between **Ultimate-*L* (ℵ₁)** and **MM<sup>++</su
 
 ### 3.2 Woodin's Two Futures: Humanity at the Crossroads of the Infinite
 
-Stepping back from technical proofs during a celebrated World Science Festival symposium (*To Infinity and Beyond*), W. Hugh Woodin distilled this 154-year saga into an unforgettable philosophical reckoning for human reason.
+Stepping back from technical proofs during a celebrated World Science Festival symposium (*Infinity: The Science of Endless*, May 31, 2013), W. Hugh Woodin distilled this 154-year saga into an unforgettable philosophical reckoning for human reason.
 
 Woodin observed that because we inhabit a physical world accessible only through finite measurements and bounded empirical experience, we can never directly "see" actual infinity in a laboratory. Consequently, standing before the Continuum Hypothesis, humanity faces **two starkly divergent futures**:
 
